@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* Gveret Levin is self-hosted because it is not available through next/font/google import API. */
+@font-face {
+  font-family: "Gveret Levin";
+  src: url("/fonts/gveret-levin-hebrew.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-rubik), Arial, sans-serif;
+  background: #0a0a0a;
+  color: #ffffff;
+}
